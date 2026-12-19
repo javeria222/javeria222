@@ -105,11 +105,11 @@ javeria@dev:~$ _
 <!-- This section refreshes automatically via .github/workflows/update-readme.yml -->
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#26066](https://github.com/meshery/meshery/issues/26066#issuecomment-7866016417) in [meshery/meshery](https://github.com/meshery/meshery)
-2. 🎉 Merged PR [#3174](https://github.com/meshery/meshery.io/pull/3174) in [meshery/meshery.io](https://github.com/meshery/meshery.io)
-3. 🗣 Commented on [#2510](https://github.com/kubernetes-client/python/issues/2510#issuecomment-7143260747) in [kubernetes-client/python](https://github.com/kubernetes-client/python)
-4. 🎉 Merged PR [#23484](https://github.com/meshery/meshery/pull/23484) in [meshery/meshery](https://github.com/meshery/meshery)
-5. 💪 Opened PR [#23484](https://github.com/meshery/meshery/pull/23484) in [meshery/meshery](https://github.com/meshery/meshery)
+1. 🗣 Commented on [#26066](https://github.com/meshery/meshery/issues/26066#issuecomment-7870074939) in [meshery/meshery](https://github.com/meshery/meshery)
+2. 💪 Opened PR [#26088](https://github.com/meshery/meshery/pull/26088) in [meshery/meshery](https://github.com/meshery/meshery)
+3. 🗣 Commented on [#26066](https://github.com/meshery/meshery/issues/26066#issuecomment-7866016417) in [meshery/meshery](https://github.com/meshery/meshery)
+4. 🎉 Merged PR [#3174](https://github.com/meshery/meshery.io/pull/3174) in [meshery/meshery.io](https://github.com/meshery/meshery.io)
+5. 🗣 Commented on [#2510](https://github.com/kubernetes-client/python/issues/2510#issuecomment-7143260747) in [kubernetes-client/python](https://github.com/kubernetes-client/python)
 6. 🗣 Commented on [#3174](https://github.com/meshery/meshery.io/pull/3174#issuecomment-6805552728) in [meshery/meshery.io](https://github.com/meshery/meshery.io)
 <!--END_SECTION:activity-->
 

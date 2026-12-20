@@ -105,12 +105,12 @@ javeria@dev:~$ _
 <!-- This section refreshes automatically via .github/workflows/update-readme.yml -->
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Muhammad-Hassan-3077/PhishGuard-AI/pull/1) in [Muhammad-Hassan-3077/PhishGuard-AI](https://github.com/Muhammad-Hassan-3077/PhishGuard-AI)
-2. 🗣 Commented on [#26088](https://github.com/meshery/meshery/pull/26088#issuecomment-7872578489) in [meshery/meshery](https://github.com/meshery/meshery)
-3. 🗣 Commented on [#26066](https://github.com/meshery/meshery/issues/26066#issuecomment-7870074939) in [meshery/meshery](https://github.com/meshery/meshery)
-4. 💪 Opened PR [#26088](https://github.com/meshery/meshery/pull/26088) in [meshery/meshery](https://github.com/meshery/meshery)
-5. 🗣 Commented on [#26066](https://github.com/meshery/meshery/issues/26066#issuecomment-7866016417) in [meshery/meshery](https://github.com/meshery/meshery)
-6. 🎉 Merged PR [#3174](https://github.com/meshery/meshery.io/pull/3174) in [meshery/meshery.io](https://github.com/meshery/meshery.io)
+1. 🎉 Merged PR [#1](https://github.com/javeria222/PhishGuard-AI/pull/1) in [javeria222/PhishGuard-AI](https://github.com/javeria222/PhishGuard-AI)
+2. 💪 Opened PR [#1](https://github.com/javeria222/PhishGuard-AI/pull/1) in [javeria222/PhishGuard-AI](https://github.com/javeria222/PhishGuard-AI)
+3. 💪 Opened PR [#1](https://github.com/Muhammad-Hassan-3077/PhishGuard-AI/pull/1) in [Muhammad-Hassan-3077/PhishGuard-AI](https://github.com/Muhammad-Hassan-3077/PhishGuard-AI)
+4. 🗣 Commented on [#26088](https://github.com/meshery/meshery/pull/26088#issuecomment-7872578489) in [meshery/meshery](https://github.com/meshery/meshery)
+5. 🗣 Commented on [#26066](https://github.com/meshery/meshery/issues/26066#issuecomment-7870074939) in [meshery/meshery](https://github.com/meshery/meshery)
+6. 💪 Opened PR [#26088](https://github.com/meshery/meshery/pull/26088) in [meshery/meshery](https://github.com/meshery/meshery)
 <!--END_SECTION:activity-->
 
 <br/>
